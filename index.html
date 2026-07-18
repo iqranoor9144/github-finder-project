@@ -1,0 +1,118 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> object Document model(BOM)</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div id="container">
+        <h3>github dev finder</h3>
+        <input type="text" id="username" placeholder="enter your name">
+        <button id="search" onclick="getUser()">search</button>
+        <p id="profile"></p>
+    </div>
+
+     <script src="./app.js"></script>
+</body>
+</html> -->
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Finder</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+
+    <div class="container">
+
+        <div class="card">
+
+            <h1><i class="fab fa-github"></i> GitHub Finder</h1>
+            <p class="subtitle">Search any GitHub user profile</p>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Enter GitHub Username..."
+                >
+
+                <button id="searchBtn">
+                    <i class="fas fa-search"></i>
+                    Search 
+                </button>
+            </div>
+<div id="loader" class="loader"></div>
+            <div id="result">
+
+                <img id="avatar" src="" alt="Profile Image">
+
+                <h2 id="name"></h2>
+
+                <p id="login"></p>
+
+                <p id="bio"></p>
+
+                <div class="stats">
+
+                    <div class="box">
+                        <h3 id="repos">0</h3>
+                        <span>Repositories</span>
+                    </div>
+
+                    <div class="box">
+                        <h3 id="followers">0</h3>
+                        <span>Followers</span>
+                    </div>
+
+                    <div class="box">
+                        <h3 id="following">0</h3>
+                        <span>Following</span>
+                    </div>
+
+                </div>
+
+                <div class="info">
+
+                    <p>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span id="location">Not Available</span>
+                    </p>
+
+                    <p>
+                        <i class="fas fa-link"></i>
+                        <a id="profileLink" target="_blank">
+                            Visit GitHub Profile
+                        </a>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
